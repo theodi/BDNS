@@ -200,14 +200,13 @@ classes = [
         "Code": x["asset_abbreviation"],
         "Name": x["asset_description"],
         "Definition": x["asset_description"],
-        "Description": x["asset_description"],
         "ClassType": "Class",
-        "RelatedIfcEntityNamesList": [x["ifc4_3"]],
+        "RelatedIfcEntityNamesList": [x["ifc4_3"]] if x["ifc4_3"] else [],
     }
     for x in bdns
 ]
 for c in classes:
-    if c["RelatedIfcEntityNamesList"][0] in map_ifc_parents:
+    if c["RelatedIfcEntityNamesList"] and c["RelatedIfcEntityNamesList"][0] in map_ifc_parents:
         parent_ifc = map_ifc_parents[c["RelatedIfcEntityNamesList"][0]]
         if parent_ifc != c["Code"]:
             c["ParentClassCode"] = parent_ifc

@@ -347,7 +347,7 @@ Prefix format label
 
 
 ```
-UK-LON-BLD1_TSTAT-1
+GB-LON-BLD1_TSTAT-1
 ```
 
 

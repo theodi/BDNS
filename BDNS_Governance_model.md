@@ -79,6 +79,7 @@ The active organisations participating in the Community Group are:
 * Google
 * Lloret
 * Max Fordham LLP
+* One Sightsolutions
 
 ### Chair(s)
 

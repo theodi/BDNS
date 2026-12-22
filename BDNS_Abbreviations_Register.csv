@@ -1,12 +1,14 @@
 asset_description,asset_abbreviation,can_be_connected,dbo_entity_type,ifc4_3,ifc2x3,is_ifc_default
+access control - QR code reader,ACQR,1,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
+access control - RFID controller,RFIDC,1,,IfcController,IfcControllerType,0
+access control - RFID reader,RFIDR,1,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
 access control - access control system,ACS,1,,IfcSystem,IfcSystem,0
 access control - audio intercom,AIC,1,,IfcAudioVisualApplianceTELEPHONE,IfcElectricApplianceTypeTELEPHONE,0
 access control - biometric reader,BIOR,1,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
 access control - door release button,RTE,1,,IfcSwitchingDeviceMOMENTARYSWITCH,IfcSwitchingDeviceType,0
 access control - proximity reader - generic,PROXR,1,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
-access control - RFID controller,RFIDC,1,,IfcController,IfcControllerType,0
-access control - RFID reader,RFIDR,1,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
 access control - video intercom,VIC,1,,IfcAudioVisualApplianceTELEPHONE,IfcElectricApplianceTypeTELEPHONE,0
+access equipment - building maintenance unit,BMU,1,,IfcTransportElementLIFTINGGEAR,IfcTransportElementType,0
 actuator,ACT,1,,IfcActuator,IfcActuatorType,1
 actuator - frost protection switch,FPSW,1,,IfcActuatorELECTRICACTUATOR,IfcActuatorTypeELECTRICACTUATOR,0
 actuator - motorized window operator,WDO,1,,IfcActuatorELECTRICACTUATOR,IfcActuatorTypeELECTRICACTUATOR,0
@@ -21,7 +23,6 @@ air handling unit - dedicated outside air system unit,DOAS,1,HVAC/DOAS,IfcUnitar
 air handling unit - heat recovery unit,HRU,1,HVAC/AHU,IfcAirToAirHeatRecovery,IfcAirToAirHeatRecoveryType,1
 air handling unit - make-up air handler,MAU,1,HVAC/MAU,IfcUnitaryEquipmentAIRHANDLER,IfcUnitaryEquipmentTypeAIRHANDLER,0
 air handling unit - roof top unit,RTU,1,HVAC/AHU,IfcUnitaryEquipmentROOFTOPUNIT,IfcUnitaryEquipmentTypeROOFTOPUNIT,0
-air terminal box - air curtain,ARCT,1,,IfcAirTerminal,IfcAirTerminalType,0
 air terminal - air valve - extract,EAV,1,,IfcAirTerminal,IfcAirTerminalType,0
 air terminal - air valve - supply,SAV,1,,IfcAirTerminal,IfcAirTerminalType,0
 air terminal - generic,AT,1,,IfcAirTerminal,IfcAirTerminalType,1
@@ -32,6 +33,7 @@ air terminal - louvre,LOU,1,,IfcAirTerminalLOUVRE,IfcAirTerminalTypeLINEARGRILLE
 air terminal - louvre - exhaust/extract,ELOU,1,,IfcAirTerminalLOUVRE,IfcAirTerminalTypeLINEARGRILLE,0
 air terminal - louvre - inlet/intake,ILOU,1,,IfcAirTerminalLOUVRE,IfcAirTerminalTypeLINEARGRILLE,0
 air terminal box,ATB,1,,IfcAirTerminalBox,IfcAirTerminalBoxType,1
+air terminal box - air curtain,ARCT,1,,IfcAirTerminal,IfcAirTerminalType,0
 air terminal box - constant air volume box,CAV,1,,IfcAirTerminalBoxCONSTANTFLOW,IfcAirTerminalBoxTypeCONSTANTFLOW,0
 air terminal box - constant air volume box - extract,CAVE,1,,IfcAirTerminalBoxCONSTANTFLOW,IfcAirTerminalBoxTypeCONSTANTFLOW,0
 air terminal box - constant air volume box - extract - fixed,CAVEF,1,,IfcAirTerminalBoxCONSTANTFLOW,IfcAirTerminalBoxTypeCONSTANTFLOW,0
@@ -106,6 +108,7 @@ beverage machine - knock out chute,BVKOC,0,,IfcWasteTerminal,IfcWasteTerminalTyp
 beverage machine - steamer,BVS,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 beverage machine - water boiler,BVWB,0,,IfcBoilerWATER,IfcBoilerTypeWATER,0
 borehole,BHL,0,,IfcBorehole,IfcBuildingElementProxyType,1
+break glass unit,BGU,1,SAFETY/BGU,IfcAlarmBREAKGLASSBUTTON,IfcAlarmTypeBREAKGLASSBUTTON,0
 burner - boiler,BLR,1,HVAC/BLR,IfcBoiler,IfcBoilerType,1
 burner - furnace,FR,1,,IfcBurner,IfcBuildingElementProxy,0
 burner - generic,BUR,1,,IfcBurner,IfcEnergyConversionDevice,1
@@ -119,6 +122,7 @@ cable management - cable tray,CATR,0,,IfcCableCarrierSegmentCABLETRAYSEGMENT,Ifc
 cable management - cable trunking,CATRK,0,,IfcCableCarrierSegmentCABLETRUNKINGSEGMENT,IfcCableCarrierSegmentTypeCABLETRUNKINGSEGMENT,0
 cable management - floor trunking,CAFTRK,0,,IfcCableCarrierSegmentCABLETRUNKINGSEGMENT,IfcCableCarrierSegmentTypeCABLETRUNKINGSEGMENT,0
 camera,CAM,1,,IfcAudioVisualApplianceCAMERA,IfcElectricApplianceType,0
+camera - CCTV joystick,CCTVJS,1,,IfcController,IfcControllerType,0
 camera - pan tilt zoom camera,PTZCAM,1,,IfcAudioVisualApplianceCAMERA,IfcElectricApplianceType,0
 chiller,CH,1,HVAC/CH,IfcChiller,IfcChillerType,1
 chiller - air cooled chiller,ACCH,1,HVAC/CH,IfcChillerAIRCOOLED,IfcChillerTypeAIRCOOLED,0
@@ -209,6 +213,7 @@ dispenser - cereal,DISPC,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 dispenser - ice/beverage,DISPIB,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 dispenser - juice,DISPJ,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 dispenser - milk,DISPMK,0,,IfcElectricAppliance,IfcElectricApplianceType,0
+dispenser - soap,DISPSP,0,,IfcSanitaryTerminal,IfcSanitaryTerminalType,0
 dispenser - soft serve ice cream,DISPIC,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 dispenser - water,DISPW,0,,IfcElectricAppliance,IfcElectricApplianceType,0
 distribution - chamber,DCE,0,,IfcDistributionChamberElement,IfcDistributionChamberElementType,1
@@ -258,6 +263,8 @@ electric appliance - hand dryer,HDY,0,,IfcElectricApplianceHANDDRYER,IfcElectric
 electric appliance - oven,OVN,0,,IfcElectricApplianceELECTRICCOOKER,IfcElectricApplianceTypeELECTRICCOOKER,0
 electric appliance - scanning device,SCAN,0,,IfcCommunicationsApplianceSCANNER,IfcElectricApplianceTypeSCANNER,0
 electric appliance - steamer,STE,0,,IfcElectricAppliance,IfcElectricApplianceType,0
+electric distribution - EVC electric vehicle charging distribution panel,EVDP,1,ELECTRICAL/PANEL,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
+electric distribution - EVC electric vehicle charging equipment,EVCE,1,,IfcOutletPOWEROUTLET,IfcOutletTypePOWEROUTLET,0
 electric distribution - active harmonic filter,AHF,1,,IfcElectricFlowStorageDeviceHARMONICFILTER,IfcElectricFlowStorageDeviceTypeHARMONICFILTER,0
 electric distribution - automatic transfer switch,ATS,1,,IfcSwitchingDevice,IfcSwitchingDeviceType,0
 electric distribution - branch circuit panel board 120/208V,LVCPB,0,ELECTRICAL/PANEL,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
@@ -271,8 +278,6 @@ electric distribution - distribution panel 120/208V,LVDP,1,ELECTRICAL/PANEL,IfcD
 electric distribution - distribution panel 277/480V,HVDP,1,ELECTRICAL/PANEL,IfcDistributionBoardDISTRIBUTIONBOARD,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
 electric distribution - distribution panel for itc equipment,ITDP,1,ELECTRICAL/PANEL,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
 electric distribution - electric switch,ELSW,1,,IfcSwitchingDeviceTOGGLESWITCH,IfcSwitchingDeviceTypeTOGGLESWITCH,0
-electric distribution - EVC electric vehicle charging distribution panel,EVDP,1,ELECTRICAL/PANEL,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
-electric distribution - EVC electric vehicle charging equipment,EVCE,1,,IfcOutletPOWEROUTLET,IfcOutletTypePOWEROUTLET,0
 electric distribution - high voltage switchboard,HVSB,1,,IfcDistributionBoardSWITCHBOARD,IfcElectricDistributionPointSWITCHBOARD,0
 electric distribution - invertor,IVT,1,,IfcTransformerINVERTER,IfcTransformerType,0
 electric distribution - kitchen electric distribution panel/board,KDP,1,ELECTRICAL/PANEL,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
@@ -377,7 +382,6 @@ filter - water conditioner,WCR,1,,IfcFilterWATERFILTER,IfcFilterTypeWATERFILTER,
 filter - water softener,WSR,1,,IfcFilterWATERFILTER,IfcFilterTypeWATERFILTER,0
 fire detection - alarm annunciator sounder or beacon,FAS,1,,IfcAlarm,IfcAlarmType,0
 fire detection - aspirating smoke detector,ASD,1,SAFETY/SD,IfcSensorSMOKESENSOR,IfcSensorTypeSMOKESENSOR,0
-fire detection - break glass unit,BGU,1,SAFETY/BGU,IfcAlarmBREAKGLASSBUTTON,IfcAlarmTypeBREAKGLASSBUTTON,0
 fire detection - control and indication equipment,CIE,1,,IfcUnitaryControlElementINDICATORPANEL,IfcElectricDistributionPointINDICATORPANEL,0
 fire detection - flame detector,FLMD,1,,IfcSensorFIRESENSOR,IfcSensorTypeFIRESENSOR,0
 fire detection - gas detector,GD,1,SENSOR,IfcSensorGASSENSOR,IfcSensorTypeGASSENSOR,0
@@ -669,13 +673,13 @@ pump - transfer pump,TRP,1,HVAC/PMP,IfcPump,IfcPumpType,0
 pump - vacuum pump,VCP,1,HVAC/PMP,IfcPump,IfcPumpType,0
 pump - waste water pump,WWP,1,HVAC/PMP,IfcPump,IfcPumpType,0
 pump - wet riser pump,WRP,1,HVAC/PMP,IfcPump,IfcPumpType,0
-pv ac disconnect,PVACDS,0,,IfcSwitchingDeviceSWITCHDISCONNECTOR,IfcSwitchingDeviceTypeSWITCHDISCONNECTOR,0
 pv ac combiner,PVACC,1,,IfcTransformerINVERTER,IfcTransformerType,0
+pv ac disconnect,PVACDS,0,,IfcSwitchingDeviceSWITCHDISCONNECTOR,IfcSwitchingDeviceTypeSWITCHDISCONNECTOR,0
 pv data acquisition system,PVDAS,1,,IfcController,IfcControllerType,0
 pv dc combiner,PVDCC,0,,IfcDistributionBoard,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
 pv dc disconnect,PVDCDS,0,,IfcSwitchingDeviceSWITCHDISCONNECTOR,IfcSwitchingDeviceTypeSWITCHDISCONNECTOR,0
-pv distribution board,PVDB,1,,IfcDistributionBoardDISTRIBUTIONBOARD,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
 pv dc-ac inverter,PVI,1,,IfcTransformerINVERTER,IfcTransformerType,0
+pv distribution board,PVDB,1,,IfcDistributionBoardDISTRIBUTIONBOARD,IfcElectricDistributionPointDISTRIBUTIONBOARD,0
 pv microgrid controller,PVMC,1,,IfcController,IfcControllerType,0
 pv module-level power electronics,PVMLPE,0,,IfcController,IfcControllerType,0
 pv panel,PVP,1,,IfcSolarDeviceSOLARPANEL,IfcDiscreteAccessoryType,0
@@ -697,6 +701,7 @@ refrigeration - retarder/proover,REFRP,0,,IfcElectricApplianceREFRIGERATOR,IfcEl
 sand oil interceptor,SOI,0,,IfcInterceptorOIL,IfcWasteTerminalTypeOILINTERCEPTOR,0
 sand separator,SSP,0,,IfcInterceptor,IfcWasteTerminalType,0
 sanitary terminal,SAN,0,,IfcSanitaryTerminal,IfcSanitaryTerminalType,1
+sanitary terminal - WC (toilet),WC,0,,IfcSanitaryTerminalTOILETPAN,IfcSanitaryTerminalTypeTOILETPAN,1
 sanitary terminal - bath,BATH,0,,IfcSanitaryTerminalBATH,IfcSanitaryTerminalTypeBATH,1
 sanitary terminal - bidet,BIDET,0,,IfcSanitaryTerminalBIDET,IfcSanitaryTerminalTypeBIDET,1
 sanitary terminal - cistern,CIST,0,,IfcSanitaryTerminalCISTERN,IfcSanitaryTerminalTypeCISTERN,1
@@ -708,7 +713,6 @@ sanitary terminal - tap,TAP,0,,IfcValveFAUCET,IfcValveTypeFAUCET,0
 sanitary terminal - urinal,UR,0,,IfcSanitaryTerminalURINAL,IfcSanitaryTerminalTypeURINAL,1
 sanitary terminal - wash hand basin,WHB,0,,IfcSanitaryTerminalWASHHANDBASIN,IfcSanitaryTerminalTypeWASHHANDBASIN,1
 sanitary terminal - washroom vanity trough,WVT,0,,IfcSanitaryTerminalSINK,IfcSanitaryTerminalTypeSINK,0
-sanitary terminal - WC (toilet),WC,0,,IfcSanitaryTerminalTOILETPAN,IfcSanitaryTerminalTypeTOILETPAN,1
 sensor,SNS,1,,IfcSensor,IfcSensorType,1
 sensor - CO sensor,COS,1,SENSOR,IfcSensorCOSENSOR,IfcSensorTypeGASSENSOR,0
 sensor - CO2 sensor,CDS,1,SENSOR,IfcSensorCO2SENSOR,IfcSensorTypeCO2SENSOR,0
@@ -732,9 +736,9 @@ sensor - multi sensor,MTS,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - nitrogen dioxide sensor,NDS,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - particulate matter sensor,PMS,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - people counting sensor,PCS,1,SENSOR,IfcSensor,IfcSensorType,0
+sensor - people counting sensor (virtual),PCSV,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - people counting sensor - area count,PCSA,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - people counting sensor - threshold count,PCST,1,SENSOR,IfcSensor,IfcSensorType,0
-sensor - people counting sensor (virtual),PCSV,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - pressure sensor,PS,1,SENSOR,IfcSensorPRESSURESENSOR,IfcSensorTypePRESSURESENSOR,0
 sensor - seismic sensor,SSS,1,SENSOR,IfcSensor,IfcSensorType,0
 sensor - sound level sensor,SLS,1,SENSOR,IfcSensorSOUNDSENSOR,IfcSensorTypeSOUNDSENSOR,0
@@ -932,6 +936,7 @@ valve - isolation valve,ISV,0,HVAC/VLV,IfcValveISOLATING,IfcValveTypeISOLATING,0
 valve - level control valve,LCV,0,HVAC/VLV,IfcValve,IfcValveType,0
 valve - make up water valve,MUV,0,HVAC/VLV,IfcValve,IfcValveType,0
 valve - master thermostatic valve,MMV,0,HVAC/VLV,IfcValve,IfcValveType,0
+valve - oil valve,OV,0,,IfcValve,IfcValveType,0
 valve - pressure attenuator,PA,0,HVAC/VLV,IfcValve,IfcValveType,0
 valve - pressure control valve,PCV,0,HVAC/VLV,IfcValve,IfcValveType,0
 valve - pressure independent control valve,PICV,0,HVAC/VLV,IfcValve,IfcValveType,0
