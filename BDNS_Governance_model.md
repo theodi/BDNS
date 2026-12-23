@@ -72,13 +72,18 @@ The W3C provide the group with a homepage, a means to publish specifications, an
 
 The active organisations participating in the Community Group are:
 
-* Arup
-* British Land
-* BuildingsIOT
-* FPC
-* Google
-* Lloret
-* Max Fordham LLP
+* AdaptiveBuildings
+* [Arup](https://www.arup.com/)
+* [British Land](https://www.britishland.com/)
+* [FPC](https://www.fpc-global.com/)
+* [Google](https://www.google.com/)
+* [Kajima](https://www.kajima.co.jp/)
+* [Lloret](https://www.lloret.co.uk/)
+* [LMG](https://www.lmgiq.com/)
+* [Max Fordham LLP](https://www.maxfordham.com/)
+* [One Sightsolutions](https://onesight.solutions/)
+* [Onuma](https://www.onuma-bim.com/)
+* [Skanska](https://www.skanska.com/)
 
 ### Chair(s)
 
@@ -246,7 +251,7 @@ Any change to the register of names will follow the process for [proposing speci
 
 The ODI's contribution during Phase 1 (2019/2020) of the project was funded through the Arup-ODI Partnership agreement.
 
-[Arup](https://www.arup.com), [Buildings IoT](https://www.buildingsiot.com/) and [FPC](https://www.fpc-global.com/) worked in 2020 and 2021 as part of agreed Statement of Works funded by Google to undertake the following:
+[Arup](https://www.arup.com) and [FPC](https://www.fpc-global.com/) worked in 2020 and 2021 as part of agreed Statement of Works funded by Google to undertake the following:
  
 * Facilitate the adoption of a Google internal list of abbreviations into BDNS.
 * Review, updating and addition of Google project related abbreviations.
