@@ -72,18 +72,19 @@ The W3C provide the group with a homepage, a means to publish specifications, an
 
 The active organisations participating in the Community Group are:
 
-* Arup
-* British Land
-* BuildingsIOT
-* FPC
-* Google
-* Kajima
-* Lloret
-* LMG
-* Max Fordham LLP
-* One Sightsolutions
-* Onuma
-* Skanska
+* AdaptiveBuildings
+* [Arup](https://www.arup.com/)
+* [British Land](https://www.britishland.com/)
+* [BuildingsIOT](https://www.buildingsiot.com/)
+* [FPC](https://www.fpc-global.com/)
+* [Google](https://www.google.com/)
+* [Kajima](https://www.kajima.co.jp/)
+* [Lloret](https://www.lloret.co.uk/)
+* [LMG](https://www.lmgiq.com/)
+* [Max Fordham LLP](https://www.maxfordham.com/)
+* [One Sightsolutions](https://onesight.solutions/)
+* [Onuma](https://www.onuma-bim.com/)
+* [Skanska](https://www.skanska.com/)
 
 ### Chair(s)
 
