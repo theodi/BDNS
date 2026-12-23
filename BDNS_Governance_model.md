@@ -77,9 +77,13 @@ The active organisations participating in the Community Group are:
 * BuildingsIOT
 * FPC
 * Google
+* Kajima
 * Lloret
+* LMG
 * Max Fordham LLP
 * One Sightsolutions
+* Onuma
+* Skanska
 
 ### Chair(s)
 
